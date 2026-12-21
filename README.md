@@ -1,73 +1,54 @@
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="Eduardo Martins — Desenvolvimento Web e Banco de Dados" />
-  <a href="https://www.linkedin.com/in/eduardo-martins-180a58204"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:druhenrique57@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+<img src="assets/banner.png" width="100%" alt="Eduardo Martins — Desenvolvimento Web e Banco de Dados" />
+
+<img src="assets/apresentacao.svg" width="100%" alt="Desenvolvimento Web, Banco de Dados, Automação e Integração" />
+
+<a href="https://www.linkedin.com/in/eduardo-martins-180a58204"><img width="26%" src="assets/linkedin.png" alt="LinkedIn de Eduardo Martins" /></a>&nbsp;
+<a href="mailto:druhenrique57@gmail.com"><img width="26%" src="assets/email.png" alt="E-mail: druhenrique57@gmail.com" /></a>&nbsp;
+<a href="https://github.com/EduMartins57?tab=repositories"><img width="26%" src="assets/repositorios.png" alt="Ver repositórios" /></a>
+
 </div>
 
-## 01. Sobre mim
-
-<img align="right" src="assets/avatar.webp" width="230" alt="Avatar pixelado de Eduardo Martins" />
+## Sobre mim
 
 Sou Eduardo Martins, apaixonado por desenvolvimento e banco de dados, transformando desafios tecnológicos em soluções inteligentes, eficientes e escaláveis.
 
-Meus projetos recentes têm foco em desenvolvimento web, combinando interfaces intuitivas com soluções eficientes de banco de dados.
+Nos meus projetos recentes, o foco está na construção de aplicações web, combinando interfaces intuitivas, integração de sistemas e soluções eficientes de banco de dados.
 
-```text
-> whoami
-Eduardo Martins
-> current_focus
-Desenvolvimento Web
-Banco de Dados
-Automação e Integração
-```
+## Áreas de atuação
 
-<br clear="all" />
+<img src="assets/especialidades.png" width="100%" alt="Desenvolvimento Web; Banco de Dados; Dashboards e Analytics; Automação e Integração" />
 
-## 02. Áreas de atuação
+## Tecnologias e ferramentas
 
-- Desenvolvimento Web — aplicações modernas e responsivas.
-- Banco de Dados — gerenciamento e otimização de consultas.
-- Dashboards e Análise de Dados — indicadores e visualização.
-- Automação e Integração — processos e sistemas integrados.
+<img src="assets/stack.png" width="100%" alt="Frontend: HTML5, CSS3, JavaScript, React, Next.js, Bootstrap. Backend: Python, Node.js, PHP, C#, Express.js. Bancos de dados: SQL Server, MySQL, PostgreSQL, MongoDB. Ferramentas: Git, GitHub, VS Code, SSMS, Windows, Linux. Inteligência artificial: ChatGPT e Claude AI." />
 
-## 03. Tecnologias e ferramentas
-
-### Frontend
-
-![HTML5](https://img.shields.io/badge/HTML5-24292F?style=for-the-badge&labelColor=B50915) ![CSS3](https://img.shields.io/badge/CSS3-24292F?style=for-the-badge&labelColor=B50915) ![JavaScript](https://img.shields.io/badge/JavaScript-24292F?style=for-the-badge&labelColor=B50915) ![React](https://img.shields.io/badge/React-24292F?style=for-the-badge&labelColor=B50915) ![Next.js](https://img.shields.io/badge/Next.js-24292F?style=for-the-badge&labelColor=B50915) ![Bootstrap](https://img.shields.io/badge/Bootstrap-24292F?style=for-the-badge&labelColor=B50915)
-
-### Backend e Programação
-
-![Python](https://img.shields.io/badge/Python-24292F?style=for-the-badge&labelColor=B50915) ![Node.js](https://img.shields.io/badge/Node.js-24292F?style=for-the-badge&labelColor=B50915) ![PHP](https://img.shields.io/badge/PHP-24292F?style=for-the-badge&labelColor=B50915) ![C#](https://img.shields.io/badge/C%23-24292F?style=for-the-badge&labelColor=B50915) ![Express.js](https://img.shields.io/badge/Express.js-24292F?style=for-the-badge&labelColor=B50915)
-
-### Bancos de Dados
-
-![SQL Server](https://img.shields.io/badge/SQL%20Server-24292F?style=for-the-badge&labelColor=B50915) ![MySQL](https://img.shields.io/badge/MySQL-24292F?style=for-the-badge&labelColor=B50915) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292F?style=for-the-badge&labelColor=B50915) ![MongoDB](https://img.shields.io/badge/MongoDB-24292F?style=for-the-badge&labelColor=B50915)
-
-### Ferramentas de Desenvolvimento
-
-![Git](https://img.shields.io/badge/Git-24292F?style=for-the-badge&labelColor=B50915) ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&labelColor=B50915) ![VS Code](https://img.shields.io/badge/VS%20Code-24292F?style=for-the-badge&labelColor=B50915) ![SSMS](https://img.shields.io/badge/SSMS-24292F?style=for-the-badge&labelColor=B50915) ![Windows](https://img.shields.io/badge/Windows-24292F?style=for-the-badge&labelColor=B50915) ![Linux](https://img.shields.io/badge/Linux-24292F?style=for-the-badge&labelColor=B50915)
-
-### Inteligência Artificial e Produtividade
-
-![ChatGPT](https://img.shields.io/badge/ChatGPT-24292F?style=for-the-badge&labelColor=B50915) ![Claude AI](https://img.shields.io/badge/Claude%20AI-24292F?style=for-the-badge&labelColor=B50915)
-
-## 04. Projetos em destaque
-
-<!-- Adicione projetos públicos ou autorizados aqui. -->
-Projetos voltados ao desenvolvimento web, integração de sistemas e soluções de banco de dados.
-
-## 05. Estatísticas do GitHub
+## Projetos em destaque
 
 <div align="center">
-  <img width="49%" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=EduMartins57&show_icons=true&locale=pt-br&bg_color=0D1117&title_color=FF404B&text_color=FFFFFF&icon_color=E50914&border_color=30363D" />
-  <img width="49%" alt="Linguagens mais utilizadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EduMartins57&layout=compact&locale=pt-br&bg_color=0D1117&title_color=FF404B&text_color=FFFFFF&border_color=30363D" />
-  <img width="100%" alt="Histórico de contribuições" src="https://github-readme-activity-graph.vercel.app/graph?username=EduMartins57&bg_color=0D1117&color=FFFFFF&line=E50914&point=FF404B&area=true&hide_border=true&custom_title=Hist%C3%B3rico%20de%20Contribui%C3%A7%C3%B5es" />
+<a href="https://github.com/EduMartins57/mrts-control-managementt-REACT"><img width="49%" src="assets/projeto-estoque.png" alt="Controle de Estoque MRTS — JavaScript e React" /></a>
+<a href="https://github.com/EduMartins57/JartinsParking"><img width="49%" src="assets/projeto-parking.png" alt="Jartins Parking — PHP e CSS" /></a>
 </div>
 
-## 06. Conecte-se comigo
+[Ver todos os meus repositórios públicos](https://github.com/EduMartins57?tab=repositories)
 
-[LinkedIn](https://www.linkedin.com/in/eduardo-martins-180a58204) · [E-mail](mailto:druhenrique57@gmail.com)
+## GitHub Analytics
+
+<img src="assets/estatisticas.svg" width="100%" alt="Estatísticas públicas e distribuição de linguagens" />
+
+<img src="assets/atividade.svg" width="100%" alt="Atividade semanal no GitHub nos últimos 12 meses" />
+
+### Contribution Snake
+
+<img src="assets/snake.svg" width="100%" alt="Animação das contribuições públicas do GitHub" />
+
+<sub>Estatísticas públicas atualizadas automaticamente pelo GitHub Actions. Distribuição de linguagens calculada por bytes nos repositórios próprios públicos.</sub>
 
 ---
-<div align="center"><b>CÓDIGO. DADOS. PERFORMANCE. INOVAÇÃO.</b><br/>EM / Eduardo Martins</div>
+
+<div align="center">
+
+<img src="assets/assinatura.png" width="100%" alt="EM — Código. Dados. Performance. Inovação." />
+
+</div>

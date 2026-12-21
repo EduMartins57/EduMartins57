@@ -1,0 +1,41 @@
+name: Atualizar perfil EM
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 9 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/atualizar_perfil.py'
+      - '.github/workflows/atualizar-perfil.yml'
+permissions:
+  contents: write
+concurrency:
+  group: perfil-em
+  cancel-in-progress: false
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gerar cartões e calendário próprios
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: python3 scripts/atualizar_perfil.py
+      - name: Atualizar Contribution Snake
+        continue-on-error: true
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake.svg?palette=github-dark&color_snake=#ff4554&color_dots=#242e3a,#4c2431,#8c243b,#cf3c50,#ff7181
+      - name: Registrar imagens atualizadas
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/estatisticas.svg assets/atividade.svg assets/snake.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "chore: atualizar estatisticas do perfil"
+          git pull --rebase origin main
+          git push origin HEAD:main
